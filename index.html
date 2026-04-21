@@ -1,0 +1,2115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hijab Pashmina Viscose - BMC Trend Style</title>
+    <style>
+        /* ============ RESET & BASE ============ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #8B6F5E;
+            --primary-dark: #6B5344;
+            --primary-light: #C4A882;
+            --accent: #D4A574;
+            --cream: #FFF8F0;
+            --dark: #2C2C2C;
+            --gray: #777;
+            --white: #FFFFFF;
+            --gold: #C9A96E;
+            --rose: #E8C4C4;
+            --sage: #B5C5B8;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark);
+            line-height: 1.7;
+            background: var(--cream);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* ============ NAVBAR ============ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--dark);
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-btn {
+            background: var(--primary);
+            color: var(--white) !important;
+            padding: 10px 25px !important;
+            border-radius: 50px;
+            font-weight: 600 !important;
+            transition: all 0.3s !important;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary-dark) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139,111,94,0.3);
+        }
+
+        .nav-btn::after {
+            display: none !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--dark);
+            border-radius: 3px;
+            transition: all 0.3s;
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            margin-top: 70px;
+            min-height: 92vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--cream) 0%, #F5E6D3 50%, var(--rose) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(212,165,116,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(232,196,196,0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 span {
+            color: var(--accent);
+            position: relative;
+        }
+
+        .hero-text h1 span::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(212,165,116,0.3);
+            z-index: -1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--white);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            margin-bottom: 35px;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(139,111,94,0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-img-wrapper {
+            width: 450px;
+            height: 550px;
+            background: linear-gradient(145deg, var(--primary-light), var(--rose));
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .hero-img-wrapper::before {
+            content: '🧕';
+            font-size: 12rem;
+            opacity: 0.6;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: var(--white);
+            padding: 15px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .floating-card.card-1 {
+            top: 20px;
+            right: -30px;
+            animation-delay: 0s;
+        }
+
+        .floating-card.card-2 {
+            bottom: 40px;
+            left: -30px;
+            animation-delay: 1.5s;
+        }
+
+        .floating-card .card-label {
+            font-size: 0.7rem;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .floating-card .card-value {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* ============ STATS BAR ============ */
+        .stats-bar {
+            background: var(--white);
+            padding: 40px 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .stats-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.2rem;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        .stat-item p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        /* ============ SECTION COMMON ============ */
+        .section {
+            padding: 90px 30px;
+        }
+
+        .section-container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header .tag {
+            display: inline-block;
+            background: rgba(212,165,116,0.15);
+            color: var(--accent);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            font-weight: 800;
+        }
+
+        .section-header p {
+            color: var(--gray);
+            max-width: 600px;
+            margin: 15px auto 0;
+            font-size: 1.05rem;
+        }
+
+        /* ============ TREND SECTION ============ */
+        .trend-section {
+            background: var(--white);
+        }
+
+        .trend-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .trend-card {
+            background: var(--cream);
+            border-radius: 20px;
+            padding: 35px;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .trend-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--primary-light));
+            transform: scaleX(0);
+            transition: transform 0.4s;
+        }
+
+        .trend-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .trend-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .trend-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .trend-card h3 {
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .trend-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        .trend-tag {
+            display: inline-block;
+            background: rgba(201,169,110,0.15);
+            color: var(--gold);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        /* ============ PRODUCTS ============ */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+        }
+
+        .product-img {
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+            position: relative;
+        }
+
+        .product-card:nth-child(1) .product-img {
+            background: linear-gradient(135deg, #E8C4C4, #F5D5D5);
+        }
+
+        .product-card:nth-child(2) .product-img {
+            background: linear-gradient(135deg, #B5C5B8, #D0DDD2);
+        }
+
+        .product-card:nth-child(3) .product-img {
+            background: linear-gradient(135deg, #C4A882, #D4BFA2);
+        }
+
+        .product-card:nth-child(4) .product-img {
+            background: linear-gradient(135deg, #A8B5C4, #C4D0DD);
+        }
+
+        .product-card:nth-child(5) .product-img {
+            background: linear-gradient(135deg, #C4B8A8, #DDD5C4);
+        }
+
+        .product-card:nth-child(6) .product-img {
+            background: linear-gradient(135deg, #D4A574, #E0BFA2);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--gold);
+            color: var(--white);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .product-badge.new {
+            background: var(--sage);
+            color: var(--dark);
+        }
+
+        .product-info {
+            padding: 25px;
+        }
+
+        .product-info h3 {
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .product-info .material {
+            color: var(--gray);
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+        }
+
+        .product-price {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .product-price .current {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .product-price .original {
+            font-size: 0.9rem;
+            color: #bbb;
+            text-decoration: line-through;
+        }
+
+        .product-colors {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .color-dot {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 2px solid #eee;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .color-dot:hover {
+            transform: scale(1.2);
+        }
+
+        .product-btn {
+            width: 100%;
+            padding: 12px;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .product-btn:hover {
+            background: var(--primary-dark);
+            box-shadow: 0 5px 15px rgba(139,111,94,0.3);
+        }
+
+        /* ============ BMC SECTION ============ */
+        .bmc-section {
+            background: var(--white);
+        }
+
+        .bmc-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: auto auto;
+            gap: 15px;
+        }
+
+        .bmc-card {
+            background: var(--cream);
+            border-radius: 16px;
+            padding: 25px;
+            transition: all 0.3s;
+            border-left: 4px solid var(--accent);
+        }
+
+        .bmc-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+
+        .bmc-card.wide {
+            grid-column: span 2;
+        }
+
+        .bmc-card h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .bmc-card ul {
+            list-style: none;
+        }
+
+        .bmc-card ul li {
+            padding: 6px 0;
+            font-size: 0.9rem;
+            color: var(--dark);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bmc-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .bmc-card ul li::before {
+            content: '✦';
+            color: var(--accent);
+            font-size: 0.6rem;
+        }
+
+        /* ============ PRICING SECTION ============ */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            align-items: center;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 40px 35px;
+            text-align: center;
+            transition: all 0.4s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+        }
+
+        .pricing-card.featured {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            transform: scale(1.05);
+            box-shadow: 0 30px 60px rgba(139,111,94,0.3);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+
+        .pricing-card .plan-name {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .pricing-card.featured .plan-name {
+            color: var(--primary-light);
+        }
+
+        .pricing-card .plan-price {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .pricing-card .plan-price span {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .pricing-card .plan-desc {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .pricing-card.featured .plan-desc {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features li {
+            padding: 8px 0;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-features li .check {
+            color: var(--sage);
+            font-weight: bold;
+        }
+
+        .pricing-card.featured .pricing-features li {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .pricing-btn {
+            width: 100%;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+        }
+
+        .pricing-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .pricing-card.featured .pricing-btn {
+            background: var(--white);
+            color: var(--primary);
+            border-color: var(--white);
+        }
+
+        .pricing-card.featured .pricing-btn:hover {
+            background: var(--cream);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold);
+            color: var(--white);
+            padding: 5px 20px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* ============ DETAIL PRODUK ============ */
+        .detail-section {
+            background: var(--white);
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .detail-image {
+            height: 500px;
+            background: linear-gradient(145deg, var(--rose), var(--primary-light));
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .detail-content h2 {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .detail-content .price-tag {
+            font-size: 2rem;
+            color: var(--accent);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .detail-content .price-tag span {
+            font-size: 1rem;
+            color: #bbb;
+            text-decoration: line-through;
+            font-weight: 400;
+            margin-left: 10px;
+        }
+
+        .detail-content p {
+            color: var(--gray);
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+
+        .detail-specs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .spec-item {
+            background: var(--cream);
+            padding: 15px 20px;
+            border-radius: 12px;
+        }
+
+        .spec-item .spec-label {
+            font-size: 0.75rem;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .spec-item .spec-value {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-top: 3px;
+        }
+
+        .size-options {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .size-btn {
+            padding: 10px 20px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            background: var(--white);
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .size-btn:hover, .size-btn.active {
+            border-color: var(--accent);
+            background: rgba(212,165,116,0.1);
+            color: var(--accent);
+        }
+
+        /* ============ TESTIMONIALS ============ */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: var(--dark);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .testimonial-card:nth-child(1) .author-avatar { background: var(--rose); }
+        .testimonial-card:nth-child(2) .author-avatar { background: var(--sage); }
+        .testimonial-card:nth-child(3) .author-avatar { background: #D4BFA2; }
+
+        .author-info .author-name {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary-dark);
+        }
+
+        .author-info .author-role {
+            font-size: 0.8rem;
+            color: var(--gray);
+        }
+
+        /* ============ FAQ ============ */
+        .faq-section {
+            background: var(--white);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border: 1px solid #eee;
+            border-radius: 14px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--primary-dark);
+            font-size: 1rem;
+            background: var(--cream);
+        }
+
+        .faq-question .icon {
+            font-size: 1.3rem;
+            color: var(--accent);
+            transition: transform 0.3s;
+        }
+
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            color: var(--gray);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 20px 25px;
+            max-height: 300px;
+        }
+
+        .faq-item.active .faq-question .icon {
+            transform: rotate(45deg);
+        }
+
+        /* ============ CTA SECTION ============ */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            text-align: center;
+            padding: 80px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 400px;
+            height: 400px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+
+        .cta-section::after {
+            content: '';
+            position: absolute;
+            bottom: -40%;
+            right: -10%;
+            width: 350px;
+            height: 350px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 50%;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-content h2 {
+            font-size: 2.5rem;
+            color: var(--white);
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .cta-content p {
+            color: rgba(255,255,255,0.7);
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--white);
+            color: var(--primary);
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        /* ============ FOOTER ============ */
+        .footer {
+            background: var(--dark);
+            color: rgba(255,255,255,0.7);
+            padding: 70px 30px 30px;
+        }
+
+        .footer-container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 1rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 10px;
+        }
+
+        .payment-methods span {
+            background: rgba(255,255,255,0.1);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        /* ============ BACK TO TOP ============ */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(139,111,94,0.3);
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text p {
+                margin: 0 auto 35px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                display: none;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .trend-grid,
+            .product-grid,
+            .testimonial-grid,
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .bmc-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .bmc-card.wide {
+                grid-column: span 1;
+            }
+
+            .detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px 30px;
+                gap: 15px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .trend-grid,
+            .product-grid,
+            .testimonial-grid,
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bmc-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .pricing-card.featured:hover {
+                transform: translateY(-10px);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .detail-specs {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-content h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Hijab<span>Pashmina</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#trend">Trend</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#detail">Detail</a></li>
+                <li><a href="#harga">Harga</a></li>
+                <li><a href="#bmc">BMC</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#kontak" class="nav-btn">Hubungi Kami</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="beranda">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-badge">✨ Trend 2026</div>
+                <h1>Hijab Pashmina <span>Viscose</span> Premium</h1>
+                <p>Temukan koleksi hijab pashmina viscose terbaru dengan kualitas premium, bahan adem, jatuh sempurna, dan warna-warna trendy yang cocok untuk segala aktivitas harian Anda.</p>
+                <div class="hero-buttons">
+                    <a href="#produk" class="btn-primary">🛒 Belanja Sekarang</a>
+                    <a href="#trend" class="btn-secondary">Lihat Trend →</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <div class="floating-card card-1">
+                        <div class="card-label">Rating</div>
+                        <div class="card-value">⭐ 4.9/5.0</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-label">Terjual</div>
+                        <div class="card-value">15K+ pcs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <div class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>15K+</h3>
+                <p>Produk Terjual</p>
+            </div>
+            <div class="stat-item">
+                <h3>4.9 ⭐</h3>
+                <p>Rating Pelanggan</p>
+            </div>
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Pilihan Warna</p>
+            </div>
+            <div class="stat-item">
+                <h3>98%</h3>
+                <p>Pelanggan Puas</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TREND ========== -->
+    <section class="section trend-section" id="trend">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">🔥 Trend 2026</div>
+                <h2>Trend Style Hijab Era Sekarang</h2>
+                <p>Ikuti perkembangan trend hijab terkini yang sedang digandrungi para hijabers di seluruh Indonesia</p>
+            </div>
+            <div class="trend-grid">
+                <div class="trend-card">
+                    <div class="trend-icon">🎀</div>
+                    <h3>Style Oversized Pashmina</h3>
+                    <p>Tren pashmina berukuran lebar (180x75cm) yang memberikan kesan flowy dan elegan. Mudah dibentuk menjadi berbagai gaya tanpa inner.</p>
+                    <span class="trend-tag">Most Popular</span>
+                </div>
+                <div class="trend-card">
+                    <div class="trend-icon">🌿</div>
+                    <h3>Earth Tone Colors</h3>
+                    <p>Warna-warna earth tone seperti sage green, dusty pink, mocca, dan nude menjadi pilihan utama hijabers modern tahun 2026.</p>
+                    <span class="trend-tag">Color Trend</span>
+                </div>
+                <div class="trend-card">
+                    <div class="trend-icon">✨</div>
+                    <h3>Turbo & Halfmoon Style</h3>
+                    <p>Gaya turban modern dan halfmoon yang simpel tapi tetap stylish, cocok untuk aktivitas daily dan formal.</p>
+                    <span class="trend-tag">Style Alert</span>
+                </div>
+                <div class="trend-card">
+                    <div class="trend-icon">🧵</div>
+                    <h3>Layering Minimalis</h3>
+                    <p>Trend layering hijab dengan inner ciput ninja atau ciput rajut yang memberikan kesan rapi dan syar'i.</p>
+                    <span class="trend-tag">Daily Look</span>
+                </div>
+                <div class="trend-card">
+                    <div class="trend-icon">💎</div>
+                    <h3>Aksesoris Bros Premium</h3>
+                    <p>Penggunaan bros magnetic dan pin hijab dengan desain minimalis dari bahan titanium yang tidak merusak kain.</p>
+                    <span class="trend-tag">Accessory</span>
+                </div>
+                <div class="trend-card">
+                    <div class="trend-icon">🌸</div>
+                    <h3>Pastel & Monokrom</h3>
+                    <p>Kombinasi warna pastel soft dengan outfit monokrom menciptakan tampilan yang clean dan aesthetic.</p>
+                    <span class="trend-tag">OOTD Inspo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUK ========== -->
+    <section class="section" id="produk">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">🛍️ Koleksi Kami</div>
+                <h2>Produk Hijab Pashmina Viscose</h2>
+                <p>Pilihan koleksi pashmina viscose premium dengan berbagai warna dan ukuran</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Dusty Pink</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 89.000</span>
+                            <span class="original">Rp 149.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#E8C4C4;"></span>
+                            <span class="color-dot" style="background:#B5C5B8;"></span>
+                            <span class="color-dot" style="background:#C4A882;"></span>
+                            <span class="color-dot" style="background:#A8B5C4;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge new">New Arrival</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Sage Green</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 89.000</span>
+                            <span class="original">Rp 149.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#B5C5B8;"></span>
+                            <span class="color-dot" style="background:#D0DDD2;"></span>
+                            <span class="color-dot" style="background:#8FA892;"></span>
+                            <span class="color-dot" style="background:#A3B5A6;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Mocca</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 89.000</span>
+                            <span class="original">Rp 149.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#C4A882;"></span>
+                            <span class="color-dot" style="background:#A8896C;"></span>
+                            <span class="color-dot" style="background:#D4BFA2;"></span>
+                            <span class="color-dot" style="background:#8B6F5E;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge new">New Arrival</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Baby Blue</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 89.000</span>
+                            <span class="original">Rp 149.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#A8B5C4;"></span>
+                            <span class="color-dot" style="background:#C4D0DD;"></span>
+                            <span class="color-dot" style="background:#8899AA;"></span>
+                            <span class="color-dot" style="background:#B8C5D4;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Limited</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Lilac</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 99.000</span>
+                            <span class="original">Rp 169.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#C4B8D4;"></span>
+                            <span class="color-dot" style="background:#D4C8E0;"></span>
+                            <span class="color-dot" style="background:#A898B8;"></span>
+                            <span class="color-dot" style="background:#B8A8C4;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        🧣
+                    </div>
+                    <div class="product-info">
+                        <h3>Pashmina Viscose Premium - Terracotta</h3>
+                        <p class="material">100% Viscose • 180x75cm • Plain</p>
+                        <div class="product-price">
+                            <span class="current">Rp 89.000</span>
+                            <span class="original">Rp 149.000</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background:#D4A574;"></span>
+                            <span class="color-dot" style="background:#E0BFA2;"></span>
+                            <span class="color-dot" style="background:#C49564;"></span>
+                            <span class="color-dot" style="background:#D9B48C;"></span>
+                        </div>
+                        <button class="product-btn">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DETAIL PRODUK ========== -->
+    <section class="section detail-section" id="detail">
+        <div class="section-container">
+            <div class="detail-grid">
+                <div class="detail-image">🧕</div>
+                <div class="detail-content">
+                    <h2>Hijab Pashmina Viscose Premium</h2>
+                    <div class="price-tag">Rp 89.000 <span>Rp 149.000</span></div>
+                    <p>Hijab pashmina viscose premium dengan bahan 100% viscose berkualitas tinggi. Tekstur halus, adem, dan jatuh sempurna di bahu. Cocok untuk daily wear maupun acara formal. Tersedia dalam 50+ pilihan warna trendy.</p>
+
+                    <div class="detail-specs">
+                        <div class="spec-item">
+                            <div class="spec-label">Bahan</div>
+                            <div class="spec-value">100% Viscose</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Ukuran</div>
+                            <div class="spec-value">180 x 75 cm</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Berat</div>
+                            <div class="spec-value">± 120 gram</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Tipe</div>
+                            <div class="spec-value">Plain / Polos</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Jahitan</div>
+                            <div class="spec-value">Overdeck Rapi</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Sifat</div>
+                            <div class="spec-value">Adem & Tidak Licin</div>
+                        </div>
+                    </div>
+
+                    <p style="font-weight:600; margin-bottom:10px;">Pilih Warna:</p>
+                    <div class="product-colors" style="margin-bottom:20px;">
+                        <span class="color-dot" style="background:#E8C4C4; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#B5C5B8; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#C4A882; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#A8B5C4; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#D4A574; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#2C2C2C; width:30px; height:30px;"></span>
+                        <span class="color-dot" style="background:#FFFFFF; width:30px; height:30px; border:2px solid #ddd;"></span>
+                    </div>
+
+                    <p style="font-weight:600; margin-bottom:10px;">Pilih Ukuran:</p>
+                    <div class="size-options">
+                        <button class="size-btn active">175x70</button>
+                        <button class="size-btn">180x75</button>
+                        <button class="size-btn">200x80</button>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary">🛒 Beli Sekarang</a>
+                        <a href="#" class="btn-secondary">💬 Chat Admin</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="section" id="harga">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">💰 Harga Paket</div>
+                <h2>Pilihan Paket Hemat</h2>
+                <p>Dapatkan harga spesial dengan pembelian paket bundling</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card">
+                    <div class="plan-name">Starter</div>
+                    <div class="plan-price"><span>Rp</span> 89K</div>
+                    <p class="plan-desc">1 Pcs Pashmina Viscose</p>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 1 Pcs Hijab Pashmina</li>
+                        <li><span class="check">✓</span> Bahan 100% Viscose</li>
+                        <li><span class="check">✓</span> Jahitan Overdeck</li>
+                        <li><span class="check">✓</span> Pilihan 50+ Warna</li>
+                        <li><span class="check">✓</span> Free Packaging</li>
+                    </ul>
+                    <button class="pricing-btn">Pilih Paket</button>
+                </div>
+                <!-- Bundling (Featured) -->
+                <div class="pricing-card featured">
+                    <div class="popular-badge">⭐ PALING LARIS</div>
+                    <div class="plan-name">Bundling 5 Pcs</div>
+                    <div class="plan-price"><span>Rp</span> 349K</div>
+                    <p class="plan-desc">Hemat Rp 96.000!</p>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 5 Pcs Hijab Pashmina</li>
+                        <li><span class="check">✓</span> Bahan 100% Viscose</li>
+                        <li><span class="check">✓</span> Jahitan Overdeck Premium</li>
+                        <li><span class="check">✓</span> Mix Warna Bebas Pilih</li>
+                        <li><span class="check">✓</span> Free Bros Magnetic</li>
+                        <li><span class="check">✓</span> Free Inner Ciput</li>
+                        <li><span class="check">✓</span> Free Packaging Exclusive</li>
+                        <li><span class="check">✓</span> Free Ongkir Jawa</li>
+                    </ul>
+                    <button class="pricing-btn">Pilih Paket</button>
+                </div>
+                <!-- Reseller -->
+                <div class="pricing-card">
+                    <div class="plan-name">Reseller 10 Pcs</div>
+                    <div class="plan-price"><span>Rp</span> 599K</div>
+                    <p class="plan-desc">Hanya Rp 59.900/pcs!</p>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 10 Pcs Hijab Pashmina</li>
+                        <li><span class="check">✓</span> Harga Reseller Spesial</li>
+                        <li><span class="check">✓</span> Mix Warna Bebas Pilih</li>
+                        <li><span class="check">✓</span> Free Bros Magnetic</li>
+                        <li><span class="check">✓</span> Free Katalog Digital</li>
+                        <li><span class="check">✓</span> Support Dropship</li>
+                        <li><span class="check">✓</span> Free Ongkir Seluruh Indonesia</li>
+                    </ul>
+                    <button class="pricing-btn">Gabung Reseller</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BMC ========== -->
+    <section class="section bmc-section" id="bmc">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">📊 Business Model</div>
+                <h2>Business Model Canvas</h2>
+                <p>Strategi bisnis Hijab Pashmina Viscose dalam kerangka BMC</p>
+            </div>
+            <div class="bmc-grid">
+                <!-- Key Partners -->
+                <div class="bmc-card">
+                    <h4>🤝 Key Partners</h4>
+                    <ul>
+                        <li>Pabrik Tekstil Viscose</li>
+                        <li>Supplier Kain Import</li>
+                        <li>Kurir Pengiriman (JNE, J&T)</li>
+                        <li>Payment Gateway</li>
+                        <li>Influencer & Selebgram</li>
+                        <li>Reseller & Dropshipper</li>
+                    </ul>
+                </div>
+                <!-- Key Activities -->
+                <div class="bmc-card">
+                    <h4>⚡ Key Activities</h4>
+                    <ul>
+                        <li>Produksi & QC Hijab</li>
+                        <li>Content Creation</li>
+                        <li>Digital Marketing</li>
+                        <li>Customer Service</li>
+                        <li>Riset Trend Warna</li>
+                        <li>Manajemen Stok</li>
+                    </ul>
+                </div>
+                <!-- Key Resources -->
+                <div class="bmc-card wide">
+                    <h4>🔑 Key Resources</h4>
+                    <ul>
+                        <li>Bahan Baku Viscose Premium Import</li>
+                        <li>Tim Desain & Pattern Maker</li>
+                        <li>Workshop Produksi dengan Mesin Modern</li>
+                        <li>Platform E-Commerce (Shopee, Tokopedia, TikTok Shop)</li>
+                        <li>Brand & Social Media Following (100K+)</li>
+                        <li>Database Pelanggan 15.000+</li>
+                    </ul>
+                </div>
+                <!-- Value Proposition -->
+                <div class="bmc-card wide">
+                    <h4>💎 Value Propositions</h4>
+                    <ul>
+                        <li>Bahan 100% Viscose Premium - Adem, Halus, Tidak Licin</li>
+                        <li>50+ Pilihan Warna Trendy Earth Tone & Pastel</li>
+                        <li>Jahitan Overdeck Rapi & Tahan Lama</li>
+                        <li>Harga Terjangkau dengan Kualitas Premium</li>
+                        <li>Ukuran Oversized (180x75cm) - Mudah Di-Styling</li>
+                        <li>Garansi Tukar Baru Jika Cacat</li>
+                        <li>Free Packaging Aesthetic</li>
+                    </ul>
+                </div>
+                <!-- Customer Relationships -->
+                <div class="bmc-card">
+                    <h4>💬 Customer Relationships</h4>
+                    <ul>
+                        <li>WhatsApp & Chat Support 24/7</li>
+                        <li>Loyalty Program & Poin</li>
+                        <li>Newsletter & Info Promo</li>
+                        <li>Instagram & TikTok Engagement</li>
+                        <li>Garansi & After Sales</li>
+                    </ul>
+                </div>
+                <!-- Channels -->
+                <div class="bmc-card">
+                    <h4>📢 Channels</h4>
+                    <ul>
+                        <li>TikTok Shop & Live Shopping</li>
+                        <li>Shopee & Tokopedia</li>
+                        <li>Instagram & Facebook</li>
+                        <li>Website Resmi</li>
+                        <li>Marketplace Offline (Reseller)</li>
+                    </ul>
+                </div>
+                <!-- Customer Segments -->
+                <div class="bmc-card">
+                    <h4>👥 Customer Segments</h4>
+                    <ul>
+                        <li>Wanita Muslim Usia 15-40 Tahun</li>
+                        <li>Pelajar & Mahasiswa</li>
+                        <li>Women Worker & Profesional</li>
+                        <li>Reseller & Dropshipper</li>
+                        <li>Hijab Fashion Enthusiast</li>
+                    </ul>
+                </div>
+                <!-- Cost Structure -->
+                <div class="bmc-card">
+                    <h4>💸 Cost Structure</h4>
+                    <ul>
+                        <li>Bahan Baku Kain Viscose</li>
+                        <li>Biaya Produksi & Jahit</li>
+                        <li>Marketing & Advertising</li>
+                        <li>Packaging & Shipping</li>
+                        <li>Gaji Karyawan</li>
+                        <li>Platform Fee Marketplace</li>
+                    </ul>
+                </div>
+                <!-- Revenue Streams -->
+                <div class="bmc-card wide">
+                    <h4>💰 Revenue Streams</h4>
+                    <ul>
+                        <li>Penjualan Satuan Pashmina Viscose (Rp 89.000/pcs)</li>
+                        <li>Paket Bundling 5 Pcs (Rp 349.000)</li>
+                        <li>Paket Reseller 10 Pcs (Rp 599.000)</li>
+                        <li>Penjualan Aksesoris (Bros, Inner, Pin)</li>
+                        <li>Pre-Order Koleksi Limited Edition</li>
+                        <li>Kerjasama Wholesale dengan Toko Hijab</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section" id="testimoni">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">💬 Testimoni</div>
+                <h2>Apa Kata Pelanggan Kami</h2>
+                <p>Ribuan pelanggan puas dengan kualitas hijab pashmina viscose kami</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Bahan viscosenya beneran adem banget! Jatuhnya cantik dan nggak gampang kusut. Warnanya juga sesuai foto. Sudah beli 5 pcs untuk koleksi daily!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <div class="author-name">Aisyah Putri</div>
+                            <div class="author-role">Mahasiswa, Jakarta</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Saya reseller dan pelanggan saya selalu repeat order. Kualitas konsisten, packaging rapi, dan pengiriman cepat. Recommended banget!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍💼</div>
+                        <div class="author-info">
+                            <div class="author-name">Fatimah Zahra</div>
+                            <div class="author-role">Reseller, Bandung</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Pashmina viscose ini favorit saya! Harganya affordable tapi kualitasnya premium. Warnanya earth tone semua, cocok banget sama outfit kerja."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍💻</div>
+                        <div class="author-info">
+                            <div class="author-name">Nur Halimah</div>
+                            <div class="author-role">Professional, Surabaya</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section faq-section" id="faq">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="tag">❓ FAQ</div>
+                <h2>Pertanyaan Umum</h2>
+                <p>Jawaban untuk pertanyaan yang sering diajukan pelanggan kami</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item active">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Apa kelebihan bahan viscose untuk hijab?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Bahan viscose memiliki keunggulan yaitu adem, menyerap keringat, jatuh sempurna, tidak licin sehingga mudah di-styling, dan memiliki tekstur yang halus di kulit. Sangat cocok untuk iklim tropis Indonesia.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Apakah bahannya transparan / nerawang?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Pashmina viscose kami memiliki ketebalan yang pas dan tidak nerawang. Namun untuk warna-warna terang seperti putih atau pastel muda, kami sarankan menggunakan inner ciput untuk hasil yang lebih optimal.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Bagaimana cara perawatan hijab viscose?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Cuci dengan air dingin atau suhu ruangan, gunakan deterjen lembut, jangan direndam terlalu lama, jangan diperas kuat, dan keringkan dengan diangin-anginkan (tidak di bawah sinar matahari langsung). Setrika dengan suhu rendah agar kain tetap awet.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Apakah bisa beli grosir / jadi reseller?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Tentu bisa! Kami membuka kesempatan untuk reseller dan dropshipper. Minimal order 10 pcs untuk harga reseller. Hubungi admin kami via WhatsApp untuk informasi lengkap dan katalog harga grosir.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Berapa lama pengiriman dan apakah ada garansi?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Pengiriman 1-3 hari untuk area Jawa dan 3-5 hari untuk luar Jawa. Kami memberikan garansi tukar baru jika produk diterima dalam kondisi cacat atau tidak sesuai pesanan. Cukup kirim foto produk sebagai bukti.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Apakah tersedia warna custom sesuai permintaan?
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Ya, kami menerima permintaan warna custom untuk pembelian minimal 20 pcs. Silakan hubungi tim kami untuk konsultasi warna dan estimasi waktu produksi.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section" id="kontak">
+        <div class="cta-content">
+            <h2>Siap Tampil Stylish dengan Hijab Pashmina Viscose?</h2>
+            <p>Dapatkan diskon 40% untuk pembelian pertama Anda. Gunakan kode promo: <strong>HIJAB2026</strong></p>
+            <a href="#" class="cta-btn">🛒 Belanja Sekarang - Diskon 40%</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Hijab<span>Pashmina</span></div>
+                    <p>Brand hijab pashmina viscose premium dengan kualitas terbaik dan harga terjangkau. Melayani pelanggan di seluruh Indonesia sejak 2020.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📸</a>
+                        <a href="#">🎵</a>
+                        <a href="#">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#trend">Trend</a></li>
+                        <li><a href="#produk">Produk</a></li>
+                        <li><a href="#harga">Harga</a></li>
+                        <li><a href="#bmc">BMC</a></li>
+                        <li><a href="#testimoni">Testimoni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Cara Order</a></li>
+                        <li><a href="#">Kebijakan Pengembalian</a></li>
+                        <li><a href="#">Jadi Reseller</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>📍 Jl. Fashion No. 123, Jakarta</li>
+                        <li>📞 +62 812-3456-7890</li>
+                        <li>📧 hello@hijabpashmina.id</li>
+                        <li>⏰ Senin - Sabtu, 08.00 - 21.00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 HijabPashmina. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <span>💳 BCA</span>
+                    <span>💳 Mandiri</span>
+                    <span>📱 GoPay</span>
+                    <span>📱 OVO</span>
+                    <span>📱 Dana</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <a href="#beranda" class="back-to-top">↑</a>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // Toggle Mobile Menu
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // FAQ Toggle
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const allItems = document.querySelectorAll('.faq-item');
+
+            allItems.forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                }
+            });
+
+            faqItem.classList.toggle('active');
+        }
+
+        // Size button toggle
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 2px 30px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.06)';
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
